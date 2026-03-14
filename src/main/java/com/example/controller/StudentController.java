@@ -23,6 +23,6 @@ public class StudentController {
             throw new StudentNotFoundException("Student with ID " + studentId + " not found");
         }
 
-        return new Student(1, "Vaishnavi", "AI&DS");
+        return new Student(1, "Snehitha", "Computer Science");
     }
 }
